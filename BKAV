@@ -1,0 +1,237 @@
+---
+marp: true
+theme: gaia
+_class: lead
+paginate: true
+backgroundColor: #ffffff
+color: #333333
+style: |
+  section {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    padding: 40px;
+  }
+  h1 {
+    color: #cc0000;
+  }
+  h2 {
+    color: #cc0000;
+    border-bottom: 3px solid #cc0000;
+  }
+  footer {
+    font-size: 0.5em;
+    color: #777777;
+  }
+  .twocol {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+---
+
+<!-- _class: lead -->
+# BÀI THUYẾT TRÌNH GIỮA KỲ
+## MÔN: QUẢN TRỊ KÊNH PHÂN PHỐI[cite: 1]
+
+**Đề tài:** Phân tích thực trạng hệ thống kênh phân phối tại Công ty Cổ phần Công nghệ Bkav[cite: 1]
+
+**Thực hiện:** Nhóm 2 – Lớp Logistics 18-01[cite: 1]
+*Đại học Đại Nam*[cite: 1]
+
+---
+
+## 1. GIỚI THIỆU TỔNG QUAN VỀ BKAV[cite: 1]
+
+<div class="twocol">
+<div>
+
+### [ Hình ảnh trụ sở chính hoặc Logo thương hiệu Bkav ][cite: 1]
+
+</div>
+<div>
+
+* **Năm thành lập:** 2001 bởi CEO Nguyễn Tử Quảng[cite: 1].
+* **Danh mục sản phẩm hỗn hợp:**[cite: 1]
+  * *Vô hình (Số hóa):* Phần mềm diệt virus Bkav Pro, Chữ ký số, Hóa đơn điện tử[cite: 1].
+  * *Hữu hình (Phần cứng):* Bphone, tai nghe AirB, thiết bị thông minh Smarthome[cite: 1].
+* **Triết lý cốt lõi:** Làm chủ công nghệ lõi[cite: 1].
+
+</div>
+</div>
+
+---
+
+## 2. ĐẶC THÙ & CÁC DÒNG CHẢY TRONG KÊNH[cite: 1]
+
+### Hệ thống phân phối đa kênh tích hợp (Omni-channel)[cite: 1]
+
+* **Dòng vận động vật chất (Physical Flow):** Quá trình dịch chuyển lưu kho, vận chuyển thẻ cào phần mềm vật lý, linh kiện, và sản phẩm phần cứng từ nhà máy tới các điểm tiêu thụ[cite: 1].
+* **Dòng thông tin (Information Flow):** Luồng dữ liệu kích hoạt mã bản quyền số hóa, đồng bộ hóa đơn hàng trực tuyến, dữ liệu quản trị chuỗi[cite: 1].
+* **Dòng tài chính (Financial Flow):** Luồng doanh thu vận động ngược chiều từ người tiêu dùng và hệ thống đại lý trung gian chảy về tài khoản hãng[cite: 1].
+
+---
+
+## 3. CẤU TRÚC KÊNH PHÂN PHỐI TRỰC TIẾP (KÊNH CẤP 0)[cite: 1]
+
+### Mô hình sơ đồ tuyến tính ngang: [BKAV] ──> [Khách hàng cuối][cite: 1]
+
+* **Kênh trực tuyến thương mại điện tử (B2C):**[cite: 1]
+  * Khách hàng cá nhân giao dịch mua và nhận hàng phần cứng/gia hạn phần mềm trực tiếp tại hệ thống website chính thức (Bkav.com.vn, Bphone.vn)[cite: 1].
+* **Kênh bán hàng trực tiếp quy mô lớn (B2B / B2G):**[cite: 1]
+  * Đội ngũ kinh doanh chuyên trách của tập đoàn tiếp cận độc lập, đàm phán trực tiếp với khối doanh nghiệp và cơ quan chính phủ để cung ứng các giải pháp an ninh mạng diện rộng[cite: 1].
+
+---
+
+## 4. KÊNH GIÁN TIẾP NGẮN (KÊNH CẤP 1)[cite: 1]
+
+### Sơ đồ liên kết: [BKAV] ──> [Nhà bán lẻ lớn] ──> [Người tiêu dùng][cite: 1]
+
+* **Phương thức vận hành:** Phân phối sản phẩm thông qua một cấp trung gian có quy mô thương mại lớn trên thị trường[cite: 1].
+* **Đối tác trung gian chiến lược:** Các chuỗi hệ thống siêu thị điện máy lớn và chuỗi cửa hàng bán lẻ thiết bị công nghệ uy tín (Thế Giới Di Động, Hoàng Hà Mobile...)[cite: 1].
+* **Sản phẩm vận động qua kênh:** Điện thoại Bphone, dòng tai nghe không dây AirB và thẻ cào vật lý bản quyền phần mềm[cite: 1].
+
+---
+
+## 5. KÊNH GIÁN TIẾP DÀI (KÊNH CẤP 2 & CẤP 3)[cite: 1]
+
+### Sơ đồ phân nhánh: [BKAV] ──> [NPP Sỉ] ──> [Đại lý cấp tỉnh] ──> [Khách hàng lẻ][cite: 1]
+
+* **Bản chất hệ thống:** Mô hình phân phối đa tầng, đa cấp bậc trung gian[cite: 1].
+* **Đặc điểm mạng lưới:** Xây dựng hệ thống cấu trúc "chân rết" khổng lồ bao gồm hàng ngàn cửa hàng sửa chữa máy tính, tiệm internet, và đại lý công nghệ quy mô nhỏ[cite: 1].
+* **Sản phẩm áp dụng:** Đây là kênh phân phối huyết mạch đem lại sự thành công vượt trội cho dòng sản phẩm thẻ cào vật lý Bkav Pro tại các khu vực huyện xã, nông thôn[cite: 1].
+
+---
+
+## 6. TỔ CHỨC BỔ TRỢ: HOẠT ĐỘNG KHO BÃI (WAREHOUSING)[cite: 1]
+
+<div class="twocol">
+<div>
+
+### [ Sơ đồ bản đồ Việt Nam đánh dấu điểm kho Hà Nội & TP.HCM ][cite: 1]
+
+</div>
+<div>
+
+* **Mạng lưới lưu kho:** Duy trì kho trung tâm tại Hà Nội (gần cơ sở sản xuất) và kho trung chuyển thứ cấp tại khu vực kinh tế TP.HCM[cite: 1].
+* **Yêu cầu kỹ thuật hàng công nghệ:**[cite: 1]
+  * *Kiểm soát môi trường:* Nghiêm ngặt giữ độ ẩm < 60% và mức nhiệt độ ổn định để bảo vệ bo mạch, linh kiện[cite: 1].
+  * *An ninh kho bãi:* Thiết lập camera giám sát chặt chẽ, chống thất thoát hàng hóa giá trị cao[cite: 1].
+
+</div>
+</div>
+
+---
+
+## 7. TỔ CHỨC BỔ TRỢ: HOẠT ĐỘNG VẬN TẢI & 3PL[cite: 1]
+
+<div class="twocol">
+<div>
+
+### Vận tải nội bộ (In-house)
+* Xe tải của hãng đảm nhận vận chuyển hàng số lượng lớn (Bulk) từ tổng kho trung tâm đến phân phối tại các Hub của chuỗi siêu thị lớn (Level 1)[cite: 1].
+
+</div>
+<div>
+
+### Thuê ngoài Logistics (3PL)
+* **Đối tác:** Viettel Post, Giao Hàng Tiết Kiệm, VNPost...[cite: 1]
+* **Vai trò:** Thực hiện logistics chặng cuối (Last-mile delivery), vận chuyển thẻ cào đến các đại lý nhỏ vùng sâu vùng xa hoặc giao đơn hàng COD trực tuyến lẻ[cite: 1].
+
+</div>
+</div>
+
+---
+
+## 8. QUẢN TRỊ DÒNG THÔNG TIN KÊNH & HỆ THỐNG ERP[cite: 1]
+
+### Mô hình tương tác: [Hệ thống ERP Bkav] < ── > [Dữ liệu POS Đại lý][cite: 1]
+
+* **Công cụ số hóa:** Ứng dụng giải pháp phần mềm quản trị doanh nghiệp hợp nhất ERP để giám sát hoạt động điều phối dòng chảy của kênh[cite: 1].
+* **Mục tiêu tối ưu chuỗi cung ứng:**[cite: 1]
+  * Đồng bộ hóa dữ liệu số lượng hàng tồn kho theo thời gian thực (Real-time) giữa doanh nghiệp sản xuất và các tổng đại lý[cite: 1].
+  * Hạn chế tối đa hiện tượng "Hiệu ứng chiếc roi da" (Bullwhip Effect) gây ra tình trạng đọng vốn kho hoặc thiếu hụt nguồn cung ảo[cite: 1].
+
+---
+
+## 9. THỰC TRẠNG XUNG ĐỘT DỌC TRONG HỆ THỐNG KÊNH[cite: 1]
+
+### Định nghĩa: Mâu thuẫn giữa các thành viên khác cấp bậc trong một chuỗi[cite: 1]
+
+* **Biểu hiện tại Bkav (Kênh sản phẩm phần cứng - Bphone):**[cite: 1]
+  * Nảy sinh xung đột lớn với các chuỗi bán lẻ công nghệ lớn về bài toán phân chia tỷ lệ phần trăm chiết khấu thương mại[cite: 1].
+  * Mâu thuẫn về cam kết chỉ tiêu KPI doanh thu bán hàng tính trên diện tích mặt bằng kệ trưng bày sản phẩm tại cửa hàng[cite: 1].
+* **Hệ quả:** Đối tác bán lẻ ngừng hợp tác, sản phẩm phần cứng bị đẩy ra khỏi hệ thống phân phối truyền thống[cite: 1].
+
+---
+
+## 10. THỰC TRẠNG XUNG ĐỘT NGANG TRÊN SÀN TMĐT[cite: 1]
+
+<div class="twocol">
+<div>
+
+### [ Ảnh chụp thực tế tình trạng loạn giá thẻ Bkav Pro trên Shopee, Lazada ][cite: 1]
+
+</div>
+<div>
+
+* **Định nghĩa:** Xung đột phát sinh giữa các trung gian phân phối có cùng cấp bậc trong mạng lưới[cite: 1].
+* **Thực trạng nhức nhối:** Các đại lý kinh doanh trực tuyến tự ý phá vỡ quy định giá sàn, "cắt máu" hoa hồng để hạ giá bán thẻ vật lý trên sàn TMĐT[cite: 1].
+* **Hậu quả tiêu cực:** Triệt tiêu hoàn toàn động lực bán hàng của các đại lý offline truyền thống do không thể cạnh tranh chi phí[cite: 1].
+
+</div>
+</div>
+
+---
+
+## 11. ĐÁNH GIÁ TỔNG KẾT HỆ THỐNG KÊNH PHÂN PHỐI[cite: 1]
+
+<div class="twocol">
+<div>
+
+### THÀNH TỰU (ƯU ĐIỂM)
+* Xây dựng mạng lưới đại lý phân phối phần mềm có độ rộng và độ phủ thị trường xuất sắc[cite: 1].
+* Quy trình logistics của sản phẩm số hóa vận hành mượt mà, tối ưu chi phí biến đổi về mức tối thiểu[cite: 1].
+
+</div>
+<div>
+
+### HẠN CHẾ (NHƯỢC ĐIỂM)
+* Kênh phân phối dành riêng cho sản phẩm phần cứng còn yếu, thu hẹp và thiếu tính ổn định lâu dài[cite: 1].
+* Quản trị giá lỏng lẻo, chưa có chế tài kiểm soát hiệu quả hành vi phá giá của đại lý trực tuyến[cite: 1].
+
+</div>
+</div>
+
+---
+
+## 12. ĐỀ XUẤT 1: ÁP DỤNG MÔ HÌNH QUẢN TRỊ VMI[cite: 1]
+
+### Tiến trình: [Dữ liệu đại lý] ──> [ERP Bkav xử lý] ──> [Tự động điều phối giao hàng][cite: 1]
+
+* **Bản chất giải pháp:** Áp dụng Mô hình VMI (Vendor Managed Inventory - Quản trị hàng tồn kho bởi nhà cung cấp)[cite: 1].
+* **Cơ chế vận hành:** Căn cứ vào dữ liệu kinh doanh được kết nối, Bkav sẽ chủ động chịu trách nhiệm theo dõi, tính toán và bổ sung lượng hàng dự trữ an toàn cho đại lý[cite: 1].
+* **Lợi ích kinh tế:** Tiết giảm chi phí lưu kho của cả chuỗi cung ứng; chủ động tích hợp, gom đơn hàng vận chuyển (Consolidation) để tối ưu hóa tải trọng phương tiện[cite: 1].
+
+---
+
+## 13. ĐỀ XUẤT 2: CHIẾN LƯỢC O2O & KẾT LUẬN[cite: 1]
+
+### Mô hình phối hợp: [Đặt mua Online tại Hãng] ──> [Nhận hàng & Dịch vụ tại Đại lý địa phương][cite: 1]
+
+* **Giải pháp kết hợp O2O (Online-to-Offline):** Khách hàng thực hiện giao dịch trực tuyến trên web hãng, hệ thống tự động điều phối đơn hàng về đại lý tin học gần nhất thực hiện vận chuyển chặng cuối và chăm sóc kỹ thuật[cite: 1].
+* **Kết luận chung:** Hệ thống kênh phân phối của Bkav cần dịch chuyển quyết liệt từ các kênh đơn lẻ rời rạc sang một mô hình chuỗi cung ứng tích hợp toàn diện[cite: 1].
+
+---
+
+## 14. DANH MỤC TÀI LIỆU THAM KHẢO[cite: 1]
+
+1. Giáo trình Quản trị Kênh phân phối – Trường Đại học Đại Nam[cite: 1].
+2. Báo cáo hoạt động thương mại & Cổng thông tin doanh nghiệp chính thức công ty Bkav (bkav.com.vn, bphone.vn)[cite: 1].
+3. Số liệu thống kê thị trường logistics bán lẻ công nghệ – Tài liệu Hiệp hội Logistics Việt Nam (VLA).
+
+---
+
+<!-- _class: lead -->
+# XIN CHÂN THÀNH CẢM ƠN THẦY CÔ VÀ CÁC BẠN ĐÃ LẮNG NGHE![cite: 1]
+
+### NHÓM 2 – LỚP LOGISTICS 18-01[cite: 1]
+**SẴN SÀNG TIẾP NHẬN CÁC CÂU HỎI THẢO LUẬN (Q&A)**[cite: 1]
